@@ -43,3 +43,7 @@ h4 {
   height: 300px;
   margin: 0 auto;
 }
+
+.code {
+  color: rgb(211, 156, 5);
+}
